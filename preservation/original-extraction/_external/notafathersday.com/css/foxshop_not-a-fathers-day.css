@@ -1,0 +1,25 @@
+/*** General ***/
+body, div, span, img, ul, li, h1, h2, h3, h4, p, from, iframe {margin:0;padding:0;color:#000;}
+img, iframe {border:0 none;}
+
+/*** Elements Related ***/
+body { background:#272727 url(/foxshop/images/fox/bkg_body.jpg) repeat-x scroll 0 0;}
+h1 {font-size:24px;font-family: Courier, "Courier New", monospace;}
+p {font-family: Courier, "Courier New", monospace;font-size:16px;margin-top:15px;}
+
+/*** Specific ***/
+h1#notfather {text-transform:Uppercase;}
+#not-a-fathers-day #mainContainer {background-color:#fff; margin:0 auto;width:917px;height:1345px;}
+#toppromo {text-align:center;}
+#not-a-fathers-day #mainContent {width:917px;}
+#leftColumn {float:left;padding-left:8px;margin-top:13px;width:228px;}
+#leftColumn #leftPromo2 {margin-top:31px}
+#rightColumn {float:right;padding-left:15px;padding-right:9px;width:657px;margin-top:13px;}
+#rightColumn #postcard {background:url(/foxshop/layout/himym-splash_postcard.jpg) no-repeat scroll 0 0; height:84px;margin-top:23px;}
+#rightColumn #postcard p {color:#710808;font-weight:bold;font-size:22px;padding-left:18px;}
+#rightColumn #postcard p#getcard {margin-top:6px;text-align:center;}
+#rightColumn #postcard a {text-decoration:underline;color:#3241de;font-family: Courier, "Courier New", monospace;font-size:16px;}
+#rightColumn #cntnt1 {margin-top:23px;text-align:center;}
+#rightColumn #cntnt2 {margin-top:23px;text-align:center;}
+
+

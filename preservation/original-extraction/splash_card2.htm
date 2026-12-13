@@ -1,0 +1,37 @@
+<html>
+<head>
+    <title>Fox Shop - Not A Fathers Day</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+    <meta http-equiv="KEYWORDS" content="">
+    <meta http-equiv="DESCRIPTION" content="">
+    <style>
+        body { font-family:Arial, Helvetica, sans-serif; text-align:center; padding:2px}
+        img, a {border:none}
+    </style>
+
+<script language=JavaScript>
+<!--
+function printPartOfPage(elementId)
+{
+ var printContent = document.getElementById(elementId);
+ var windowUrl = 'about:blank';
+ var uniqueName = new Date();
+ var windowName = 'Print' + uniqueName.getTime();
+ var printWindow = window.open(windowUrl, windowName, 'left=50000,top=50000,width=0,height=0');
+
+ printWindow.document.write(printContent.innerHTML);
+ printWindow.document.close();
+ printWindow.focus();
+ printWindow.print();
+ printWindow.close();
+}
+// -->
+</script>
+
+</head>
+
+<body>
+    <p><button onClick="JavaScript:printPartOfPage('printDiv');" style="background:#fff;width:115px;height:28px;cursor:pointer;border:0px;"> <img src="images/print_page.gif" /></button></p>
+  <div id="printDiv"><img src="images/himym_card2.jpg" id="Printable" border="0"/></div>
+</body>
+</html>

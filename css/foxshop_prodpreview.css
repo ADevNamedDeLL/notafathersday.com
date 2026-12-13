@@ -1,0 +1,48 @@
+#overlay {background-color:#000000;margin:0;position:absolute;width:100%;z-index:1001;}
+#popupDetail {background:#fff; border:1px solid #424242;position:absolute;z-index:1001;}
+#popupDetail #popupClose {float:right;width:80px;}
+#popupClose {cursor:pointer;padding:3px;text-align:right;overflow:hidden;}
+#popupClose img {position:absolute;top:-8px;right:-14px;width:29px;height:28px;}
+* html #popupClose img {right:-44px;}
+
+#popupDetail #ajaxContent div {clear:both;}
+.popupLayer {overflow:hidden;z-index:2;}
+.popupLayer {clear:both;font-family:Arial,Helvetica,sans-serif;}
+#popupDetail #ajaxContent #detailPic, #popupDetail #ajaxContent #detailInfo, #popupDetail #ajaxContent #detailMenu {clear:none;}
+* html #popupDetail #ajaxContent #detailMenu {clear:both;}
+.popupLayer #detailPic {float:left;height:auto;padding:10px 0 10px 3px;position:static;text-align:center;width:200px;}
+.popupLayer #detailInfo {border-left:1px solid #2290D6;float:right;padding:5px 10px 0;position:static;width:230px;}
+#detailInfo {color:#40536A;}
+#detailInfo h2, #detailInfo h2 a {font-size:14px;}
+.popupLayer #detailInfo h2 a {color:#B42328;font-size:13px;font-weight:bold;}
+.popupLayer #detailInfo p {margin:5px 0 0;padding:0;color:#000;}
+.popupLayer #detailInfo p a {color:#B42328;text-decoration:underline;}
+.popupLayer p a {font-size:11px;}
+.popupLayer #detailMenu {border-left:1px solid #2290D6;float:right;padding:5px 10px 10px;position:static;width:230px;}
+.popupLayer #detailMenu table {width:190px;}
+.popupLayer #detailMenu table th {overflow:hidden;padding:2px;text-align:left;width:76px;color:#B42328}
+popupLayer #detailMenu table td.price, .popupLayer #detailMenu table td.price strike, .popupLayer #detailMenu table td.price span {font-family:Verdana,Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;}
+.popupLayer #detailMenu table td {color:#2290D6;font-weight:bold;padding:2px;}
+.popupLayer #detailMenu p#dtlEmailToFriend {border:0 none;line-height:16px;margin:5px 0 0;padding:0;}
+#detailMenu p#dtlEmailToFriend {border-top:1px solid #DDDDDD;padding-top:8px;}
+#detailMenu p a {display:block;padding:0 0 0 30px;color:#000;}
+#detailMenu p a:hover {color:#2290D6;text-decoration:underline;}
+#detailMenu p#dtlEmailToFriend a {background:url(/foxshop/images/common/btnEmailToFriend.png) no-repeat scroll left center;font-size:11px;}
+.popupLayer #detailMenu p#dtlWishList {border:0 none;line-height:16px;margin:5px 0 0;padding:0;}
+#detailMenu p#dtlWishList a {background:url(/foxshop/images/common/btnAddToWishList.png) no-repeat scroll left center;font-size:11px;}
+.popupLayer #detailMenu p#dtlFaceBook {border:0 none;line-height:16px;margin:5px 0 0;padding:0;}
+#detailMenu p#dtlFaceBook a {background:url(http://static.ak.facebook.com/images/share/facebook_share_icon.gif?12:26981) no-repeat scroll left center;font-size:11px;}
+
+
+/*#popupDetail {background-color:#333333;border:1px solid #424242;overflow:hidden;padding-bottom:10px;position:absolute;width:600px;z-index:1001;}
+#popupDetail #popupClose {color:#CCCCCC;float:right;width:80px;}
+#popupClose {cursor:pointer;overflow:hidden;padding:3px;text-align:right;}
+#popupClose img {vertical-align:middle;}
+
+#detailContainer {height:330px;width:600px;}
+#popWrap {width:600px;}
+#popLeftCol {border-right:1px solid #424242;float:left;height:310px;margin:8px;width:260px;}
+#popLargeView {height:250px;padding-bottom:5px;text-align:center;width:250px;}
+#popLargeView img {height:250px;width:250px;}
+div#popWrap div#popRightCol, div#popWrap div#popRightCol a, div#popWrap div#popRightCol span, div#popWrap div#popRightCol p, div#popWrap div#popRightCol h4, div#popWrap div#popRightCol li {color:#999999;}
+#popRightCol {clear:right;float:right;width:320px;}*/

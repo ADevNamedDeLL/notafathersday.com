@@ -1,0 +1,686 @@
+[
+  {
+    "url": "http://assets.resultspage.com/autosuggest/autosuggest.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/default/images/steal-filler.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/default/images/steal-red.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/behavior/iepngfix.htc",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/btnAddToWishList.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_prodpreview.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/btnEmailToFriend.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_prodpreview.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_close.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_fox-logo_45x38.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_fx-logo_56x38.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_searchlight-logo_37x56.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_sticker.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_sticker_new.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/common/img_sticker_sale-low.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/bkg_body.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_not-a-fathers-day.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/bkg_body_holidays.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/bkg_breadcrumbs.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/bkg_bs_view-all.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_featured-shows.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_item-of-the-week.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_recently-viewed.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_right_column_cross-sells.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_right_column_cust-service.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_right_column_detail-bundle.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/hdr_shop-by.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/img_fox-logo.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/img_fx-logo_56x38.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/img_searchlight-logo_37x56.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/img_shop-by-shows_nav-link.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/images/fox/img_store-logo_holidays.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/layout/bg_tabOnGradient.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/layout/himym-splash_postcard.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_not-a-fathers-day.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/layout/img_sticker_holiday.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/foxshop/layout/img_sticker_holiday_sorry.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/images/himym_card2.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/splash_card2.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/images/himym_card3.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/splash_card3.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com/images/print_page.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/splash_card2.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/css/foxshop_default.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/css/foxshop_fox.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/css/foxshop_not-a-fathers-day.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/css/foxshop_prodpreview.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/foxshop/behavior/iepngfix.htc",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/favicon.ico",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/get-your-gear-today.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/himym_card1.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/splash_card1.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/himym_card2.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/splash_card2.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/himym_card3.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/splash_card3.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/himym_card4.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/splash_card4.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/i-am-not-a-father.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/not-a-fathers-day.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/notable-not-fathers.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/oath.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/images/print_page.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/splash_card1.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/js/AC_RunActiveContent.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/js/ajax_tools.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/js/formvalidate.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/js/main1.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/js/swfobject.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://notafathersday.com:80/js/yesmail.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://static.ak.facebook.com/images/share/facebook_share_icon.gif?12:26981",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/css/foxshop_prodpreview.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/sharer.php?u=",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://notafathersday.com/js/main1.js",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/default/images/steal-filler.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/default/images/steal-red.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/behavior/iepngfix.htc",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/btnAddToWishList.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_prodpreview.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/btnEmailToFriend.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_prodpreview.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_close.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_fox-logo_45x38.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_fx-logo_56x38.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_searchlight-logo_37x56.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_sticker.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_sticker_new.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/common/img_sticker_sale-low.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/bkg_body.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_not-a-fathers-day.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/bkg_body_holidays.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/bkg_breadcrumbs.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/bkg_bs_view-all.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_featured-shows.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_item-of-the-week.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_recently-viewed.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_right_column_cross-sells.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_right_column_cust-service.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_right_column_detail-bundle.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/hdr_shop-by.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/img_fox-logo.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/img_fx-logo_56x38.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/img_searchlight-logo_37x56.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/img_shop-by-shows_nav-link.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/images/fox/img_store-logo_holidays.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_fox.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/layout/bg_tabOnGradient.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/layout/himym-splash_postcard.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_not-a-fathers-day.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/layout/img_sticker_holiday.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com/foxshop/layout/img_sticker_holiday_sorry.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com/css/foxshop_default.css",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/css/foxshop_default.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/css/foxshop_fox.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/css/foxshop_not-a-fathers-day.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/css/foxshop_prodpreview.css",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/foxshop/behavior/iepngfix.htc",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/favicon.ico",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/get-your-gear-today.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/himym_card1.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/splash_card1.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/himym_card2.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/splash_card2.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/himym_card3.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/splash_card3.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/himym_card4.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/splash_card4.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/i-am-not-a-father.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/not-a-fathers-day.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/notable-not-fathers.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/oath.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/images/print_page.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/splash_card1.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/js/AC_RunActiveContent.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/js/ajax_tools.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/js/formvalidate.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/js/main1.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/js/swfobject.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.notafathersday.com:80/js/yesmail.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.notafathersday.com:80/",
+    "depth": 1
+  }
+]

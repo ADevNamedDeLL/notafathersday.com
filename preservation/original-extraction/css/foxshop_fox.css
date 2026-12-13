@@ -1,0 +1,110 @@
+/*** GENERAL ***/
+body {background:#1E1E1E url(/foxshop/images/fox/bkg_body_holidays.jpg) no-repeat center top;}
+
+
+/*** MAIN CONTAINER ***/
+#mainContainer { margin-top:15px }
+
+/*** HEADER ***/
+#header {border-bottom:1px solid #000;}
+
+/*** Network Logos/User Menu/Search-Cart ***/
+#nw-logos {margin-top:7px;}
+/*#nw-logos h1#homeLink {float: left;height:46px;top: 0;width: 205px;}
+#nw-logos h1#homeLink a {background:url(/foxshop/images/fox/img_fox-logo.gif) no-repeat;display: block; margin:0;height:46px;overflow: hidden;text-indent: -9999px;width: 205px;background-position:left top;}*/
+
+#nw-logos h1#homeLink {float: left;height:53px;top: 0;width: 217px;}
+#nw-logos h1#homeLink a {background:url(/foxshop/images/fox/img_store-logo_holidays.png) no-repeat;display: block; margin:0;height:53px;overflow: hidden;text-indent: -9999px;width: 217px;background-position:left top;}
+#nw-logos a {margin-left:15px; }
+#nw-logos a.nav-fx {width:56px;height:19px;background-image:url(/foxshop/images/fox/img_fx-logo_56x38.gif);margin-top:23px;}
+#nw-logos a.nav-sarchlight {width:37px;height:28px;background-image:url(/foxshop/images/fox/img_searchlight-logo_37x56.gif); margin-top:14px; }
+
+#user-menu span {border-right: 1px solid #F8D500;font-size:9px;}
+#user-menu span a {color: #FFF;font-size:11px;font-weight:bold;}
+#user-menu span a:hover {text-decoration:underline;}
+#user-menu span {border-right: 1px solid #F8D500;padding: 0 7px 0 5px;}
+#user-menu span.wishlist {padding-right:0px;border:none;}
+#user-menu span a span.count { display:inline; padding:0; margin:0; }
+
+
+/*** Top Nav ***/
+#topnav {clear:both;float:left;margin-top:20px;padding-bottom:15px;width:1000px;height:30px;overflow:hidden;}
+#topnav ul#topnav_menu {position:absolute;z-index:9999;}
+#topnav ul li.cat {float:left;width:auto;height:18px;padding:6px 15px;position:relative;}
+#topnav ul li.cat a.catLink {color:#2C85BF;font-size:18px;margin:0;overflow:hidden;height:18px;line-height:18px;z-index:1;}
+#topnav ul li.cat a.catLink:hover {color:#FFF;}
+
+/*#topnav ul li.showNavFoxLI {padding:0 15px 0 0;height:30px;}
+#topnav ul li.cat a.showNavFlyoutLink {background: url(/foxshop/images/fox/img_shop-by-shows_nav-link.gif) no-repeat scroll 0 0;width:164px;height:30px;text-indent:-9999px;display:block;} */
+#topnav ul li.showNavFoxLI div {width:740px;}
+
+#topnav ul li.flyout div {height:auto;position:absolute;border:1px solid #000;z-index:9999;background-color:#FFF;top:25px;left:10px;}
+#topnav ul li.flyout ul {float:left;padding:10px;width:224px;}
+#topnav ul li.flyout ul li {padding:3px 12px;width:200px;display:block;color:#2C85BF;}
+#topnav ul li.flyout ul li.loopTitle {font-weight:bold;line-height:16px;margin-right:0;}
+#topnav ul li.flyout ul li a {color:#000;font-weight:bold;display:block;}
+#topnav ul li.flyout ul li a:hover {color:#2C85BF;text-decoration:underline;}
+
+
+/*** Store Wide Promo ***/
+#promo {height:45px;}
+
+
+/*** Left Nav ***/
+#leftnav #featured li {border-bottom:1px solid #000000;}
+
+#leftnav h2 {height:41px;}
+#leftnav h2#shop_featured-shows {background:transparent url(/foxshop/images/fox/hdr_featured-shows.jpg) no-repeat scroll left top;}
+#leftnav h2#shop_by {background:transparent url(/foxshop/images/fox/hdr_shop-by.jpg) no-repeat scroll left top;}
+#leftnav #itemoftheweek h2 {background: transparent url(/foxshop/images/fox/hdr_item-of-the-week.jpg) no-repeat scroll left top;}
+#leftnav #recently-viewed-items h2 {background:url(/foxshop/images/fox/hdr_recently-viewed.jpg) no-repeat scroll left top;}
+
+
+/*** Content ***/
+#content {width:775px;}
+
+
+/*** HOME PAGE ***/
+#flash_home-page {width:775px;}
+
+#promo-grid_home-page {margin-top:15px;width:775px;}
+#promo-grid_home-page .promo-grid {padding-left:16px;}
+#promo-grid_home-page .promo_home-page1 {padding-left:0px;}
+#promo-grid_home-page .promo_home-page4 {padding-left:15px;}
+
+#prod_module {width:775px;margin-top:15px;}
+
+#prod_module #hdr_prod_module {width:760px;height:41px;}
+#prod_module #hdr_prod_module p.prod_module_name {display:block;float:left;width:300px;padding:13px 0 0 15px;} 
+#prod_module #hdr_prod_module a {display:block;float:right;margin-top:15px; background:url(/foxshop/images/fox/bkg_bs_view-all.png) no-repeat scroll left top;width:51px; height:8px;text-indent:-9999px;overflow:hidden}
+*:first-child+html #prod_module #hdr_prod_module a {overflow:visible;}
+#prod_module #hdr_prod_module a:hover {background-position:left bottom;}
+
+
+/*** Show Page ***/ 
+#leftnav h2#shop_by {background:url(/foxshop/images/fox/hdr_shop-by.jpg) no-repeat scroll left top;height:41px;}
+
+#show-page_title-hero {float:left;width:775px;height:155px;margin-bottom:15px;}
+#show-page_title-hero a {display:block;width:775px;height:155px;}
+#show-page_right-promo {float:right;width:210px;height:155px;margin-bottom:15px;}
+
+#breadcrumbs-and-catcontrol {width:745px;background:#161515 url(/foxshop/images/fox/bkg_breadcrumbs.jpg) repeat-x scroll left top;}
+#mainContent .breadcrumbs-and-catcontrol_bottom {background:#111111;}
+
+
+/*** PDP ***/
+#right-column_detail-page h2 {height:41px;}  
+#right_column_detail-bundle h2 {background:url(/foxshop/images/fox/hdr_right_column_detail-bundle.gif) no-repeat;}
+#right_column_cross-sells h2 {background:url(/foxshop/images/fox/hdr_right_column_cross-sells.gif) no-repeat;}
+#right_column_cust-service h2 {background:url(/foxshop/images/fox/hdr_right_column_cust-service.gif) no-repeat;}
+
+#right_column_detail-bundle ul li a.detailprice span.sale-price {color:#F8D500;}
+#right_column_cross-sells ul li a.price span.sale-price {color:#F8D500;}
+
+/*** Products ***/
+#products {width:775px;}
+#products ul li.grid {padding:15px 12px 15px 11px;}
+
+
+
+
