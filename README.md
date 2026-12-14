@@ -4,7 +4,7 @@
 
 An independent preservation of the **Not A Father's Day** website, captured by the Internet Archive on September 23, 2022.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/notafathersday.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 This project preserves the recovered static website files and their original presentation. The original page structure, content, stylesheets, scripts, images, and postcard pages have been retained. The only visible addition to the homepage is the preservation notice at the bottom.
 
